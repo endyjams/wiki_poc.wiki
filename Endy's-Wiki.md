@@ -5,7 +5,7 @@
 - **Localização**: Aracaju, Brasil
 
 ## Sobre Mim
-Sou um engenheiro de software apaixonado em criar aplicações polidas e valiosas. Atualmente, estou usando Flutter para desenvolvimento de aplicativos. Também tenho um grande interesse em desafios de programação competitiva e representei a Universidade Federal de Sergipe (UFS) nas fases nacionais das competições em 2022.
+Sou um engenheiro de software apaixonado em criar aplicações polidas e valiosas. Atualmente, estou usando Flutter para desenvolvimento de aplicativos.
 
 ## Educação
 ### Universidade Federal de Sergipe
