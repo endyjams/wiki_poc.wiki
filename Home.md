@@ -30,4 +30,4 @@ Aracaju, Brasil
 ## Projetos nos quais contribuí
 - [Sicon](https://play.google.com/store/apps/details?id=com.sicon&pcampaignid=web_share)
 - [SiconCard](https://play.google.com/store/apps/details?id=com.siconcard&pcampaignid=web_share)
-- [DigitalConsig](hhttps://play.google.com/store/apps/details?id=br.com.digitalConsig&pcampaignid=web_share)
+- [DigitalConsig](https://play.google.com/store/apps/details?id=br.com.digitalConsig&pcampaignid=web_share)
