@@ -1,7 +1,7 @@
 # Endy Melo
 **Engenheiro de Software**
 
-- **Email**: [endyjams.swe@gmail.com](mailto:endyjams.swe@gmail.com)
+- **Email**: [endy@academico.ufs.br](mailto:endyjams.swe@gmail.com)
 - **Localização**: Aracaju, Brasil
 
 ## Sobre Mim
