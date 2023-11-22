@@ -27,7 +27,7 @@ Aracaju, Brasil
 - Migrei com sucesso o sistema de geração de PDF do backend para um frontend Flutter mais confiável.
 - Projetei e implementei endpoints para API de aplicativo móvel em Golang.
 
-## Projetos nos quais contribuí
+## Projetos nos quais participo do desenvolvimento e manutenção
 - [Sicon](https://play.google.com/store/apps/details?id=com.sicon&pcampaignid=web_share)
 - [SiconCard](https://play.google.com/store/apps/details?id=com.siconcard&pcampaignid=web_share)
 - [DigitalConsig](https://play.google.com/store/apps/details?id=br.com.digitalConsig&pcampaignid=web_share)
