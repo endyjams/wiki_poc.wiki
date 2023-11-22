@@ -22,7 +22,7 @@ Aracaju, Brasil
 ## Experiência Profissional
 ### Engenheiro de Software Móvel no Grupo Fasitec
 **02/2023 – Presente | Aracaju, Brasil**
-- Desenvolvi e gerenciei o ciclo de vida de três aplicações móveis usando Flutter, Dart, iOS, Android e Azure.
+- Gerencio o ciclo de vida de três aplicações móveis usando Flutter, Dart, iOS, Android e Azure.
 - Iniciei e integrei os primeiros pipelines de implantação da empresa usando Azure DevOps.
 - Migrei com sucesso o sistema de geração de PDF do backend para um frontend Flutter mais confiável.
 - Projetei e implementei endpoints para API de aplicativo móvel em Golang.
