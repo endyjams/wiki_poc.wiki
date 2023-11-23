@@ -20,7 +20,7 @@ Aracaju, Brasil
 - **Outras Habilidades**: CI/CD (1 ano), Código Limpo (2 anos), Ambiente Ágil (1 ano)
 
 ## Experiência Profissional
-### Engenheiro de Software Móvel no Grupo Fasitec
+### Engenheiro de Software Full Stack no Grupo Fasitec
 **02/2023 – Presente | Aracaju, Brasil**
 - Gerencio o ciclo de vida de três aplicações móveis usando Flutter, Dart, iOS, Android e Azure.
 - Iniciei e integrei os primeiros pipelines de implantação da empresa usando Azure DevOps.
